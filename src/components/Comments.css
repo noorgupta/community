@@ -1,0 +1,136 @@
+/* Simple Comments Component Styles */
+
+.comments-container {
+  margin-top: 20px;
+}
+
+.comments-loading, .comments-error {
+  text-align: center;
+  padding: 20px;
+  color: #657786;
+}
+
+.comments-error {
+  color: #e0245e;
+}
+
+.comments-list {
+  margin-bottom: 20px;
+}
+
+.no-comments {
+  text-align: center;
+  padding: 20px;
+  color: #657786;
+  font-style: italic;
+}
+
+.comment {
+  background: #f7f9fa;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 3px solid #1da1f2;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.comment-header strong {
+  color: #14171a;
+}
+
+.comment-date {
+  color: #657786;
+}
+
+.comment-content {
+  color: #14171a;
+  line-height: 1.4;
+}
+
+.add-comment-section {
+  border-top: 1px solid #e1e8ed;
+  padding-top: 20px;
+}
+
+.show-comment-form-btn {
+  background-color: #1da1f2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.show-comment-form-btn:hover {
+  background-color: #1991db;
+}
+
+.comment-form {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.comment-form textarea {
+  width: 100%;
+  border: 1px solid #e1e8ed;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: inherit;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #1da1f2;
+}
+
+.comment-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: flex-end;
+}
+
+.comment-form-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.comment-form-actions button[type="button"] {
+  background: white;
+  color: #657786;
+  border: 1px solid #e1e8ed;
+}
+
+.comment-form-actions button[type="submit"] {
+  background-color: #1da1f2;
+  color: white;
+}
+
+.comment-form-actions button[type="submit"]:disabled {
+  background-color: #aab8c2;
+  cursor: not-allowed;
+}
+
+.comment-error {
+  background-color: #ffe6e6;
+  border: 1px solid #ffcccc;
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 10px;
+  color: #e0245e;
+  font-size: 0.9rem;
+}

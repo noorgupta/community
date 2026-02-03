@@ -1,0 +1,149 @@
+/* New Post Form Styles */
+
+.new-post-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.new-post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.new-post-header h2 {
+  color: #14171a;
+  margin: 0;
+}
+
+.cancel-btn {
+  background: white;
+  border: 1px solid #e1e8ed;
+  color: #657786;
+  padding: 8px 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cancel-btn:hover {
+  background-color: #f7f9fa;
+}
+
+.new-post-form {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #14171a;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e1e8ed;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #1da1f2;
+  box-shadow: 0 0 0 2px rgba(29, 161, 242, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+.form-actions button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.form-actions button[type="button"] {
+  background: white;
+  border: 1px solid #e1e8ed;
+  color: #657786;
+}
+
+.submit-btn {
+  background-color: #1da1f2;
+  color: white;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #1991db;
+}
+
+.submit-btn:disabled {
+  background-color: #aab8c2;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background-color: #ffe6e6;
+  border: 1px solid #ffcccc;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 15px;
+  color: #e0245e;
+}
+
+.posting-as {
+  text-align: center;
+  color: #657786;
+  font-size: 0.9rem;
+}
+
+.posting-as strong {
+  color: #14171a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .new-post-container {
+    padding: 15px;
+  }
+  
+  .new-post-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .new-post-form {
+    padding: 20px;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+}
